@@ -1,0 +1,168 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inclusive+Sans:ital,wght@0,300..700;1,300..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="icon" type="image/png" href="/icons/favicon.png">
+    <title>Kseniia Lyzhina</title>
+</head>
+
+<!-- <style>
+      .opening,
+  .common-case,
+  .selected-cases {
+    opacity: 0;
+    transform: scale(0.9);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+  }
+
+  .opening.visible,
+  .common-case.visible,
+  .selected-cases.visible {
+    opacity: 1;
+    transform: scale(1);
+  }
+</style> -->
+
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="left-container">
+                <div class="header-link logo">
+                    <a href="./index.html"> Kseniia Lyzhina </a>
+                </div>
+            </div>
+
+            <div class="right-container header-link">
+                <div><a href="#footer">Contacts</a></div>
+                <div>
+                    <a href="./multidisciplinary.html"> Multidisciplinary</a>
+                </div>
+                <div><a href="#selected-cases">Selected cases</a></div>
+            </div>
+        </div>
+
+        <div class="header-mobile">
+            <div class="left-container-mobile">
+                <div class="header-link logo">
+                    <a href="./index.html"> Kseniia Lyzhina </a>
+                </div>
+            </div>
+
+            <div class="burger-menu" onclick="toggleMenu()">
+                <img src="./icons/burger.png" alt="Burger Menu" />
+            </div>
+
+            <div class="right-container-mobile header-link">
+                <div>
+                    <a href="#footer">Contacts</a>
+                </div>
+                <div>
+                    <a href="./multidisciplinary.html"> Multidisciplinary</a>
+                </div>
+                <div>
+                    <a href="index.html#selected-cases">Selected Cases</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="opening">
+            <div class="text_opening">Hi there! I’m Kseniia (she/her), a graphic designer based in Berlin. I specialize in branding and digital design, combining strong design principles with frontend development skills to create distinctive and functional projects. I also teach at BBE School and mentor emerging professionals in the creative industry.</div>
+            <div class="image_opening"> <img src="./about/portrait_cropped_2.jpg" /> </div>
+        </div>
+
+        <div class="selected-cases" id="selected-cases">
+            <div>Selected cases</div>
+        </div>
+
+        <div class="common-case">
+            <div class="common-case-links common-image-description">
+                <a href="./svetcha.html"> <img src="./svetcha/13.jpg" /> </a>
+                <a href="./svetcha.html"> Soon: Svetcha Typeface — Cyrillic and Latin </a>
+            </div>
+            <div class="text hidden-on-mobile"> Type design, typography <br /> (2025)
+            </div>
+        </div>
+
+        <div class="common-case">
+            <div class="common-case-links common-image-description">
+                <a href="./searadar.html">
+                    <video autoplay muted loop playsinline>
+                        <source src="./searadar/searadar-main.mp4" type="video/mp4">
+                        Ваш браузер не поддерживает видео тег.
+                    </video>
+                </a>
+                <a href="./searadar.html"> Searadar — EU's leading yacht charter service </a>
+            </div>
+            <div class="text hidden-on-mobile">Web design, email design, communication design <br /> (2024)
+            </div>
+        </div>
+
+        <div class="delimobil-case common-case">
+            <div class="common-case-links common-image-description">
+                <a href="./delimobil.html"> <img src="./delimobil/delimobil_main.jpg" /> </a>
+                <a href="./delimobil.html"> Delimobil - car sharing leader in Russia </a>
+            </div>
+            <div class="text hidden-on-mobile"> Social media design, email design, polygraphy <br /> (2023)
+            </div>
+        </div>
+
+        <div class="slf-case common-case">
+            <div class="common-case-links common-image-description">
+                <a href="./slf.html"> <img src="./slf/slf-main.webp" /> </a>
+                <a href="./slf.html"> SLF — Street food festival in Moscow </a>
+            </div>
+            <div class="text hidden-on-mobile"> Brand identity, social media design, merchendise <br /> (2023)
+            </div>
+        </div>
+
+        <div class="social-case common-case">
+            <div class="common-case-links common-image-description">
+                <a href="./smm.html"> <img src="./smm/bemeta1.jpg" /> </a>
+                    <a href="./smm.html"> Social media design collection </a>
+            </div>
+            <div class="text hidden-on-mobile">(2021-2024)</div>
+        </div>
+
+        <!-- <div class="email-case common-case">
+            <div class="common-case-links common-image-description">
+                <a href="./emails.html"> 
+                <video autoplay muted loop playsinline>
+                    <source src="./emails/emails mail.mp4" type="video/mp4">
+                    Ваш браузер не поддерживает видео тег.
+                </video>
+                <a> Soon: Email design collection </a>
+            </div>
+            <div class="text hidden-on-mobile">(2021-2024)</div>
+        </div> -->
+
+        <div class="end-margin"></div>
+        <div class="footer" id="footer">
+            <div class="get-in-touch">
+                <div>Have a project in mind or just want to say hello? Drop me a message — I’d love to hear from you!
+                </div>
+            </div>
+            <div class="contact-links">
+                <div>
+                    <a href="https://t.me/prvrd" target="_blank">Telegram</a> /
+                    <a href="https://www.linkedin.com/in/kseniialyzhina/" target="_blank">LinkedIn</a> /
+                    <a href="mailto:kseniialyzhina.com">Email</a>
+                </div>
+            </div>
+            <div class="bottom">
+                <div class="used-fonts">Fonts in use: <br />
+                    PicNic by Mariel Nils. Distributed by velvetyne.fr. <br />
+                    Inclusive Sans by Olivia King </div>
+                <div class="copyright">© 2025 Kseniia Lyzhina</div>
+            </div>
+        </div>
+    <script src="script.js"></script>
+    </div>
+    </body>
+
+</html>
